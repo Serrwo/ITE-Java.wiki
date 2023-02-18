@@ -4,3 +4,4 @@ Spis treści:
 * Interfejsy
 * Metody
 * Słowa kluczowe
+* Stringi
