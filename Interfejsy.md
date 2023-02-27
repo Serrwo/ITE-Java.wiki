@@ -1,3 +1,5 @@
+Po dokładniejsze wyjaśnienia odwiedź źródło: [Baeldung - interfejsy](https://www.baeldung.com/java-interfaces)
+
 ## Czym jest interfejs
 W Javie, interfejs jest typem abstrakcyjnym mogącym zawierać: 
 * nagłówki metod
@@ -89,7 +91,7 @@ public void run() {
 
 
 ## Domyślna implementacja funkcji
-Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona możliwa do wywołania w klasie która ją nadpisała, jeżeli nie, to wywołana będzie domyślna implementacja zawarta w interfejsie.
+Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona wywołana, jeżeli nie, to wywołana będzie domyślna implementacja zawarta w interfejsie.
 
 ```
 public interface Printer {
