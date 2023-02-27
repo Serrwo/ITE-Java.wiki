@@ -11,7 +11,7 @@
 * [Przydatne linki](#przydatne-linki)
 * Kolekcje
 * Konstruktory
-* [Interfejsy](#interfejsy)
+* [Interfejsy](/Interfejsy/#interfejsy)
 * Metody
 * Słowa kluczowe
 * Stringi
