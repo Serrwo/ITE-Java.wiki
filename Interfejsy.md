@@ -1,12 +1,43 @@
-### Interfejsy - informacje ogólne
 ## Czym jest interfejs
-W Javie, interfejs jest typem abstrakcyjnym zawierającym metody i stałe zmienne.
+W Javie, interfejs jest typem abstrakcyjnym mogącym zawierać: 
+* nagłówki metod
+* metody statyczne
+* domyślną implementacje metod
+* zmienne stałe
 
 ```
 <modyfikator-dostępu> interface <nazwa-interfejsu> {
     //Stałe i metody
 }
 ```
+
+Za pomocą interfejsu możemy zainicjować instancję klasy która go implementuje. W takim przypadku z klasy będziemy mogli wywołać tylko metody zadeklarowane w interfejsie.
+
+```
+public interface SampleInterface {
+    void printHelloWorld();
+}
+
+public class SampleClass implements SampleInterface {
+
+    @Override
+    public void printHelloWorld() {
+        System.out.println("Hello world");
+    }
+
+    public void printGoodbyeWorld() {
+        System.out.println("Goodbye world");
+    }
+}
+
+public void run() {
+    SampleInterface sampleClass = new SampleClass();
+    
+    sampleClass.printHelloWorld(); //Output: Hello world 
+    sampleClass.printGoodbyeWorld(); // Output: error: Cannot resolve method 'printGoodbyeWorld' in 'SampleInterface'
+}
+```
+
 
 ## Nagłówki funkcji
 Pierwszym rodzajem typów jakie mogą się znaleźć w interfejsach, są nagłówki metod. Wymuszają one na klasie która implementuje dany interfejs ich implementacje.
@@ -29,8 +60,8 @@ Jeśli w interfejsie metodę oznaczymy słowem statycznym **static** to jej stan
 
 ```
 public interface Valid {
-    static void isTrue (boolean condition) {
 
+    static void isTrue (boolean condition) {
         if(condition) {
             System.out.println("Condition is true");
         } else {
@@ -44,9 +75,44 @@ public void main(String[] args) {
 }
 ```
 
+## Stałe zmienne
+Wszystkie zmienne zadeklarowane w interfejsie stałe i nie da się ich zmienić.
+```
+public interface Car {
+    int maxSpeed = 100;
+}
+public void run() {
+    int maxSpeed = Car.maxSpeed;
+    System.out.println("Max speed is " + maxSpeed + "km/h"); //Output: Max speed is 100 km/h 
+}
+```
+
 
 ## Domyślna implementacja funkcji
-Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona możliwa do wywołania w klasie która ją nadpisała, jeżeli nie to wywołana będzie domyślna implementacja zawarta w interfejsie.
+Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona możliwa do wywołania w klasie która ją nadpisała, jeżeli nie, to wywołana będzie domyślna implementacja zawarta w interfejsie.
 
 ```
+public interface Printer {
+    default void print() {
+        System.out.println("Printing...");
+    }
+}
+
+public class HpPrinter implements Printer {
+}
+
+public class CanonPrinter implements Printer {
+    @Override
+    public void print() {
+        System.out.println("Custom printing...");
+    }
+}
+
+public void run() {
+    HpPrinter hpPrinter = new HpPrinter();
+    CanonPrinter canonPrinter = new CanonPrinter();
+
+    hpPrinter.print(); //Output: Printing...
+    canonPrinter.print(); //Output: Custom printing...
+}
 ```
