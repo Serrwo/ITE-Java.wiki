@@ -5,6 +5,7 @@
 - [Kurs programowanie w Javie - pigułka](https://www.youtube.com/playlist?list=PLcr3jxpNXo4Gh_WCkEK992cxERXaQp-57)
 - [JAVASTART - Baza wiedzy](https://javastart.pl/baza-wiedzy)
 - [CodeJava](https://www.codejava.net/)
+- [Najlepsza 'wiki' dotycząca Javy](https://www.baeldung.com/java-tutorial)
 
 ## Spis treści:
 * [Przydatne linki](#przydatne-linki)
