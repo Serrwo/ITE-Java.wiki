@@ -9,7 +9,7 @@ W Javie definicja metody składa się z:
 * lista wyrzucanych wyjątków (opcjonalne)
 * ciało metody (opcjonalne)
 
-```
+```java
 <modyfikator-dostępu> <zwracana-wartość> <nazwa> (<lista-parametrów>) throws <wyrzucane-wyjątki> {
 
 }
@@ -22,7 +22,7 @@ private String print(String content) throws RuntimeException {
 
 ## Wywoływanie metod
 W Javie możemy wywołać funkcję ze stworzonej instancji chyba że jest ona zadeklarowana jako statyczna, wtedy istnieje możliwość wywołania jej z klasy bez jej uprzedniej instancjonowania 
-```
+```java
 public class SampleClass {
     public void print(String value) {
         System.out.println(value);
@@ -43,7 +43,7 @@ public void run() {
 
 ## Przeciążenie metod 
 W Javie przeciążenia metod polega na tworzeniu wielu metod o tej samej nazwie różniącej się listą przekazywanych parametrów
-```
+```java
 public void print(int value) {
     System.out.println(value);
 }
