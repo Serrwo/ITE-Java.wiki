@@ -13,6 +13,20 @@ W Javie, interfejs jest typem abstrakcyjnym mogącym zawierać:
 }
 ```
 
+Jedna klasa może implementować wiele interfejsów
+```
+public interface Engine {
+    
+}
+public interface Wheel {
+    
+}
+
+public class Car implements Engine, Wheel {
+    
+}
+```
+
 Za pomocą interfejsu możemy zainicjować instancję klasy która go implementuje. W takim przypadku z klasy będziemy mogli wywołać tylko metody zadeklarowane w interfejsie.
 
 ```
@@ -40,6 +54,28 @@ public void run() {
 }
 ```
 
+## Rozszerzenie interfejsu
+Interfejs może dziedziczyć po innym interfejsie, wystarczy że na końcu deklaracji interfejsu dodamy słowo kluczowe **extends**. W takim przypadku wszystkie metody z interfejsu dziedzicznego będą dostępne w interfejsie dziedziczącym.
+```
+public interface Tire {
+    void rip();
+}
+public interface Wheel extends Tire {
+    void spin();
+}
+
+public class Car implements Wheel {
+
+    @Override
+    public void rip() {
+        System.out.println("Spinning...");
+    }
+    @Override
+    public void spin() {
+        System.out.println("Oops...");
+    }
+}
+```
 
 ## Nagłówki funkcji
 Pierwszym rodzajem typów jakie mogą się znaleźć w interfejsach, są nagłówki metod. Wymuszają one na klasie która implementuje dany interfejs ich implementacje.
@@ -88,7 +124,6 @@ public void run() {
     System.out.println("Max speed is " + maxSpeed + "km/h"); //Output: Max speed is 100 km/h 
 }
 ```
-
 
 ## Domyślna implementacja funkcji
 Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona wywołana, jeżeli nie, to wywołana będzie domyślna implementacja zawarta w interfejsie.
