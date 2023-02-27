@@ -11,7 +11,7 @@
 * [Przydatne linki](#przydatne-linki)
 * Kolekcje
 * Konstruktory
-* [Interfejsy](/Interfejsy)
+* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
 * Metody
 * Słowa kluczowe
 * Stringi
