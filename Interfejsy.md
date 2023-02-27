@@ -115,7 +115,7 @@ public void main(String[] args) {
 
 ## Stałe zmienne
 Wszystkie zmienne zadeklarowane w interfejsie stałe i nie da się ich zmienić.
-```
+```java
 public interface Car {
     int maxSpeed = 100;
 }
