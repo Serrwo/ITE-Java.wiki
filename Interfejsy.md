@@ -7,14 +7,14 @@ W Javie, interfejs jest typem abstrakcyjnym mogącym zawierać:
 * domyślną implementacje metod
 * zmienne stałe
 Są one używane do osiągnięcia abstrakcji i polimorfizmu a także 
-```
+```java
 <modyfikator-dostępu> interface <nazwa-interfejsu> {
     //Stałe i metody
 }
 ```
 
 Jedna klasa może implementować wiele interfejsów
-```
+```java
 public interface Engine {
     
 }
@@ -29,7 +29,7 @@ public class Car implements Engine, Wheel {
 
 Za pomocą interfejsu możemy zainicjować instancję klasy która go implementuje. W takim przypadku z klasy będziemy mogli wywołać tylko metody zadeklarowane w interfejsie.
 
-```
+```java
 public interface SampleInterface {
     void printHelloWorld();
 }
@@ -56,7 +56,7 @@ public void run() {
 
 ## Rozszerzenie interfejsu
 Interfejs może dziedziczyć po innym interfejsie, wystarczy że na końcu deklaracji interfejsu dodamy słowo kluczowe **extends**. W takim przypadku wszystkie metody z interfejsu dziedzicznego będą dostępne w interfejsie dziedziczącym.
-```
+```java
 public interface Tire {
     void rip();
 }
@@ -68,18 +68,18 @@ public class Car implements Wheel {
 
     @Override
     public void rip() {
-        System.out.println("Spinning...");
+        System.out.println("Oops...");
     }
     @Override
     public void spin() {
-        System.out.println("Oops...");
+        System.out.println("Spinning...");
     }
 }
 ```
 
 ## Nagłówki funkcji
 Pierwszym rodzajem typów jakie mogą się znaleźć w interfejsach, są nagłówki metod. Wymuszają one na klasie która implementuje dany interfejs ich implementacje.
-```
+```java
 public interface Engine {
     void drive();
 }
@@ -96,7 +96,7 @@ public class Car implements Engine {
 ## Funkcje statyczne
 Jeśli w interfejsie metodę oznaczymy słowem statycznym **static** to jej stanie się ona niemożliwa do nadpisanie przez klasy które implementują interfejs w którym się znajduje. Metoda statyczna musi zawierać ciało i może być wywołana bezpośrednio z interfejsu.
 
-```
+```java
 public interface Valid {
 
     static void isTrue (boolean condition) {
@@ -128,7 +128,7 @@ public void run() {
 ## Domyślna implementacja funkcji
 Jeśli w interfejsie metodę oznaczymy słowem statycznym **default** to jej implementacja w klasie która implementuje dany interfejs jest możliwa, ale nie wymagana. Jeżeli klasa nadpisze metodę domyślną to będzie ona wywołana, jeżeli nie, to wywołana będzie domyślna implementacja zawarta w interfejsie.
 
-```
+```java
 public interface Printer {
     default void print() {
         System.out.println("Printing...");
