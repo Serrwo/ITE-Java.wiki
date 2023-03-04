@@ -11,11 +11,11 @@
 * [Przydatne linki](#przydatne-linki)
 * Kolekcje
 * Stringi
-* [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
+* [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
 * Metody
 * Konstruktory
 * Słowa kluczowe
-* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
+* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
 * Obsługa wyjątków
 * Dziedziczenie
 * Abstrakcja 
