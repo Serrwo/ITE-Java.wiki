@@ -12,7 +12,7 @@
 * Kolekcje
 * Stringi
 * [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
-* Metody
+* [Metody](https://github.com/Serrwo/ITE-Java/wiki/Metody)
 * Konstruktory
 * Słowa kluczowe
 * [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
