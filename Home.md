@@ -15,7 +15,7 @@
 * Metody
 * Konstruktory
 * Słowa kluczowe
-* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
+* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
 * Obsługa wyjątków
 * Dziedziczenie
 * Abstrakcja 
