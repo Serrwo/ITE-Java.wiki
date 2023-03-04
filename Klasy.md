@@ -1,4 +1,3 @@
-# Klasy
 * Autor: [Jan Napieralski](https://github.com/R3VANEK)
 * Ostatnia data aktualizacji: 04.03.2023
 * Materiały pomocnicze
