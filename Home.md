@@ -10,6 +10,7 @@
 ## Spis treści:
 * [Przydatne linki](#przydatne-linki)
 * Kolekcje
+* Czym jest klasa?
 * Konstruktory
 * [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
 * Metody
