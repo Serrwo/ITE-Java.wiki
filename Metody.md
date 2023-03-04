@@ -16,7 +16,7 @@ W Javie definicja metody składa się z:
 
 //Przykładowa metoda
 private String print(String content) throws RuntimeException {
-    System.out.printIn(content);
+    System.out.println(content);
 }
 ```
 
