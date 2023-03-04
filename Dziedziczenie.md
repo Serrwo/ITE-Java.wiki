@@ -75,7 +75,7 @@ public class ChildClass extends SuperClass {
 ```
 
 ## Nadpisywanie metod
-Czasami może wystąpić sytuacja w której będziemy chcieli rozszerzyć lub nawet całkowicie zmienić logikę metody z klasy bazowej. Jest to możliwe dla metod zadeklarowanych jako publiczne (public) lub chronionych (protected). Należy przy tym pamiętać że nie możemy zmienić przy tym nazwy ani listy argumentów przyjmowanych przez tą metodę. Aby nadpisać metodę z klasy bazowej wystarczy że metodę o tej samej nazwie i z tymi samymi parametrami należy oznaczyć adnotacją `@Override`
+Czasami może wystąpić sytuacja w której będziemy chcieli rozszerzyć lub nawet całkowicie zmienić logikę metody z klasy bazowej. Jest to możliwe dla metod zadeklarowanych jako publiczne (public) lub chronionych (protected). Należy przy tym pamiętać że nie możemy zmienić nazwy ani listy argumentów przyjmowanych przez tą metodę. Aby nadpisać metodę z klasy bazowej wystarczy że metodę o tej samej nazwie i z tymi samymi parametrami należy oznaczyć adnotacją `@Override`
 
 ```java
 public class SuperClass {
