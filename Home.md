@@ -10,13 +10,13 @@
 ## Spis treści:
 * [Przydatne linki](#przydatne-linki)
 * Kolekcje
-* Klasy
-* Konstruktory
-* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
-* Metody
-* Słowa kluczowe
 * Stringi
+* [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
+* Metody
+* Konstruktory
+* Słowa kluczowe
+* [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
 * Obsługa wyjątków
-* Abstrakcja 
 * Dziedziczenie
+* Abstrakcja 
 * Polimorfizm
