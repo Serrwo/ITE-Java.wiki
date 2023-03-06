@@ -11,7 +11,7 @@
 * [Przydatne linki](#przydatne-linki)
 * [Typy prymitywne w skrócie](https://github.com/Serrwo/ITE-Java/wiki/Typy-prymitywne---w-skr%C3%B3cie)
 * [Tablice](https://github.com/Serrwo/ITE-Java/wiki/Tablice)
-* Kolekcje
+* [Kolekcje](https://github.com/Serrwo/ITE-Java/wiki/Popularne-kolekcje)
 * Stringi
 * [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
 * [Metody](https://github.com/Serrwo/ITE-Java/wiki/Metody)
