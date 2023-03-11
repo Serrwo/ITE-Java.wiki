@@ -15,7 +15,7 @@
 * Stringi
 * [Klasy](https://github.com/Serrwo/ITE-Java/wiki/Klasy)
 * [Metody](https://github.com/Serrwo/ITE-Java/wiki/Metody)
-* Konstruktory
+* [Konstruktory](https://github.com/Serrwo/ITE-Java/wiki/Konstruktory)
 * Słowa kluczowe
 * [Interfejsy](https://github.com/Serrwo/ITE-Java/wiki/Interfejsy)
 * Obsługa wyjątków
