@@ -27,17 +27,17 @@ Do tej pory po I semestrze na ITE pracując w C poznaliśmy **_structy_**. Struc
 Mamy tym sposobem przed nami __deklaracje__ structa. Opisaliśmy właśnie jak w naszym programie będzie wyglądał każdy Student, jednak sama w sobie deklaracja niewiele robi. To tak jakby zapisać sobie przepis na pyszne ciasto, ale nigdy go nie użyć do zrobienia ciasta. W takim razie użyjmy naszego zadeklarowanego structa:
 ```c++
     Student st1;
-    Student st1;
+    Student st2;
 
     st1.name = "Jan Kowalski";
     st1.index_number = 273036;
     st1.age = 20;
     st1.grade = 3.5;
 
-    st1.name = "Agata Wolkowska";
-    st1.index_number = 304509;
-    st1.age = 19;
-    st1.grade = 4.75;
+    st2.name = "Agata Wolkowska";
+    st2.index_number = 304509;
+    st2.age = 19;
+    st2.grade = 4.75;
 ```
 Właśnie wykorzystaliśmy ogólny przepis (strukturę ```Student```) do zrobienia 2 __obiektów__. Nasze obiekty są reprezentacjami ogólnej struktury, konkretnymi studentami z rzeczywistymi danymi, lub używając analogii przepisu kucharskiego, konkretnym ciastem zrobionym z ogólnego przepisu. Mogliśmy potem zrobić jakieś operacje na tak utworzonych obiektach, zmieniać ich dane, wstawiać do tablicy studentów itp.
 
