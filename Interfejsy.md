@@ -6,6 +6,7 @@ W Javie, interfejs jest typem abstrakcyjnym mogącym zawierać:
 * metody statyczne
 * domyślną implementacje metod
 * zmienne stałe
+
 Są one używane do osiągnięcia abstrakcji i polimorfizmu a także 
 ```java
 <modyfikator-dostępu> interface <nazwa-interfejsu> {
